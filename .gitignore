@@ -1,0 +1,23 @@
+# Go build outputs
+bin/
+build/
+*.exe
+*.out
+*.test
+
+# macOS junk
+.DS_Store
+
+# Go modules cache
+vendor/
+
+# Local storage for URL shortener
+data.json
+
+# Logs
+*.log
+
+# Air (if you install live reload)
+.air.toml
+tmp/
+

@@ -1,0 +1,12 @@
+{
+  "url_by_code": {
+    "j6mvV27l": "https://google.com",
+    "n2GSoF2N": "https://job-boards.greenhouse.io/cloudflare/jobs/7296923?gh_jid=7296923\u0026gh_src=5ylsd31",
+    "szd2Zujz": "https://alliancewd.wd3.myworkdayjobs.com/en-GB/alpine-racing-careers/job/Enstone/Software-Engineering-Internship_JOBREQ_50234742-1?source=LinkedIn"
+  },
+  "code_by_url": {
+    "https://alliancewd.wd3.myworkdayjobs.com/en-GB/alpine-racing-careers/job/Enstone/Software-Engineering-Internship_JOBREQ_50234742-1?source=LinkedIn": "szd2Zujz",
+    "https://google.com": "j6mvV27l",
+    "https://job-boards.greenhouse.io/cloudflare/jobs/7296923?gh_jid=7296923\u0026gh_src=5ylsd31": "n2GSoF2N"
+  }
+}
